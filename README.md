@@ -1,1 +1,1 @@
-# hakitara-ai
+# tara-ai-mood-food-tracker
